@@ -1,16 +1,25 @@
-## Hi there 👋
+# Good evening, I'm Valencia703 🎯
 
-<!--
-**Valencia703/Valencia703** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Creative coder · TypeScript & Next.js
 
-Here are some ideas to get you started:
+### Things I build with
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Go & PostgreSQL, TypeScript & Node.js, Haskell, Python & FastAPI, C++, C++ & Python, JavaScript & React
+
+### Curious about
+
+- Python
+- automation
+- type systems
+
+### A few things about me
+
+- 🔭 Currently building a local-first app
+- 📍 Based in St. Louis, USA
+
+### Right now
+
+- 🔨 Building a data pipeline
+- 🧪 Exploring CSS
+
+_Cheers!_
